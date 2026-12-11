@@ -1,0 +1,767 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Lê Thị Hân ",
+      "email": "hanhan123@gmail.com",
+      "password": "Hanhanlethi2005@",
+      "title": "Ms.",
+      "phone": "0912345678",
+      "dateOfBirth": "",
+      "addresses": [
+        {
+          "id": "1795777549593",
+          "fullName": "Hân Lê Thị Hân",
+          "phone": "0912345678",
+          "streetAddress": "hgfkhk",
+          "provinceCode": "75",
+          "city": "Thành phố Đồng Nai",
+          "wardCode": "26089",
+          "region": "Phường Bình Lộc",
+          "country": "Việt Nam",
+          "isDefaultShipping": false,
+          "isDefaultBilling": true
+        },
+        {
+          "id": "1795782834829",
+          "fullName": "Hân Lê Thị Hân",
+          "phone": "0912345678",
+          "streetAddress": "hgfkhk",
+          "provinceCode": "92",
+          "city": "Thành phố Cần Thơ",
+          "wardCode": "31168",
+          "region": "Phường Bình Thủy",
+          "country": "Việt Nam",
+          "isDefaultShipping": false,
+          "isDefaultBilling": false
+        }
+      ],
+      "billingAddress": {
+        "fullName": "Lê Thị Hân",
+        "phone": "0912345678",
+        "streetAddress": "hgfkhk",
+        "city": "Thành phố Đồng Nai",
+        "region": "Phường Tam Hiệp",
+        "country": "Việt Nam",
+        "provinceCode": "75",
+        "wardCode": "26017",
+        "isDefaultBilling": true
+      }
+    },
+    {
+      "fullName": "Nguyễn Thị Hồng Hạnh",
+      "email": "cuongthinh123@gmail.com",
+      "password": "456789",
+      "id": "KiUXk1Y_f3Q",
+      "title": "Ms.",
+      "phone": "0899310556",
+      "dateOfBirth": "2005-08-22",
+      "addresses": [
+        {
+          "id": "addr_1794628592720",
+          "fullName": "Nguyễn Thị Hồng Hạnh",
+          "phone": "0342689642",
+          "streetAddress": "123, abc",
+          "city": "Tỉnh Hà Giang, Huyện Mèo Vạc",
+          "country": "Vietnam",
+          "isDefaultShipping": true,
+          "isDefaultBilling": true
+        }
+      ],
+      "billingAddress": {
+        "fullName": "Nguyễn Thị Hồng Hạnh",
+        "phone": "0899310556",
+        "streetAddress": "123, abc",
+        "city": "Tỉnh Cao Bằng",
+        "region": "Xã Bế Văn Đàn",
+        "country": "Việt Nam",
+        "provinceCode": "4",
+        "wardCode": "1636",
+        "isDefaultBilling": true
+      }
+    },
+    {
+      "fullName": "Lương Thị Hà",
+      "email": "haha123@gmail.com",
+      "password": "123456",
+      "id": "KFo2hBq2aW8"
+    },
+    {
+      "fullName": "Hana Lee",
+      "email": "nhatduydang2008@gmail.com",
+      "password": "123456789",
+      "id": "Vkuhn0MRUUc",
+      "title": "Ms.",
+      "phone": "",
+      "dateOfBirth": "",
+      "addresses": [
+        {
+          "id": "addr_1794205377941",
+          "fullName": "Hân Lê Thị Hân",
+          "phone": "0912345678",
+          "streetAddress": "12345",
+          "city": "Tỉnh Tuyên Quang, Huyện Na Hang",
+          "country": "Vietnam",
+          "isDefaultShipping": true,
+          "isDefaultBilling": true
+        }
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "1",
+      "name": "Casio"
+    },
+    {
+      "id": "2",
+      "name": "Citizen"
+    }
+  ],
+  "watches": [
+    {
+      "id": "watch-1",
+      "name": "BVLGARI ALUMINIUM WATCH",
+      "price": 89900000,
+      "isNew": true,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "BVLGARI ALUMINIUM",
+      "caseMaterial": "ALUMINIUM & TITANIUM",
+      "watchShape": "ROUND",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "RUBBER",
+      "caseSize": "LARGE MODEL",
+      "dialColor": "WHITE",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwbe039851/images/images/1260573.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwda072e6d/images/images/worn/1329122.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw21327709/images/images/1260571.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw889f0cba/images/images/1260572.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw4ad29bb8/images/images/worn/1320355.png"
+      ]
+    },
+    {
+      "id": "watch-2",
+      "name": "BVLGARI ALUMINIUM CHRONOGRAPH WATCH",
+      "price": 115000000,
+      "isNew": true,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "BVLGARI ALUMINIUM",
+      "caseMaterial": "ALUMINIUM & TITANIUM",
+      "watchShape": "ROUND",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "RUBBER",
+      "caseSize": "LARGE MODEL",
+      "dialColor": "BLACK",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw600f5759/images/images/1260570.png"
+      ]
+    },
+    {
+      "id": "watch-3",
+      "name": "BVLGARI ALUMINIUM GMT WATCH",
+      "price": 102000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "BVLGARI ALUMINIUM",
+      "caseMaterial": "STEEL",
+      "watchShape": "ROUND",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "RUBBER",
+      "caseSize": "MEDIUM MODEL",
+      "dialColor": "BLUE",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwcf916491/images/images/1679535.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw2fd23d4c/images/images/worn/1713023.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw0520cfd6/images/images/1679542.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw8b05b1cc/images/images/1679544.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw5cc1649e/images/images/1679549.png"
+      ]
+    },
+    {
+      "id": "watch-4",
+      "name": "BVLGARI ALUMINIUM DUCATI SPECIAL EDITION",
+      "price": 136000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "BVLGARI ALUMINIUM",
+      "caseMaterial": "ALUMINIUM & TITANIUM",
+      "watchShape": "ROUND",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "RUBBER",
+      "caseSize": "LARGE MODEL",
+      "dialColor": "RED",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw66bff4c4/images/images/1488363.png"
+      ]
+    },
+    {
+      "id": "watch-5",
+      "name": "SERPENTI TUBOGAS SINGLE SPIRAL WATCH",
+      "price": 183000000,
+      "isNew": true,
+      "availableOnline": true,
+      "gender": "HER",
+      "collection": "SERPENTI",
+      "caseMaterial": "STEEL",
+      "watchShape": "CURVED",
+      "movement": "QUARTZ",
+      "strapMaterial": "METAL",
+      "caseSize": "SMALL MODEL",
+      "dialColor": "SILVER",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwd4cb67a1/images/images/1149131.png"
+      ]
+    },
+    {
+      "id": "watch-6",
+      "name": "SERPENTI TUBOGAS BLACK DIAL WATCH",
+      "price": 183000000,
+      "isNew": true,
+      "availableOnline": true,
+      "gender": "HER",
+      "collection": "SERPENTI",
+      "caseMaterial": "STEEL",
+      "watchShape": "CURVED",
+      "movement": "QUARTZ",
+      "strapMaterial": "METAL",
+      "caseSize": "SMALL MODEL",
+      "dialColor": "BLACK",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw43c1ec1c/images/images/1149124.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw5de38bab/images/images/worn/1653356.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw188b2a21/images/images/1151225.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dweb132209/images/images/562812.png"
+      ]
+    },
+    {
+      "id": "watch-7",
+      "name": "SERPENTI TUBOGAS TWO-TONE ROSE GOLD WATCH",
+      "price": 293000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HER",
+      "collection": "SERPENTI",
+      "caseMaterial": "ROSE GOLD",
+      "watchShape": "CURVED",
+      "movement": "QUARTZ",
+      "strapMaterial": "METAL",
+      "caseSize": "SMALL MODEL",
+      "dialColor": "SILVER",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwdc7b0693/images/images/1149126.png"
+      ]
+    },
+    {
+      "id": "watch-8",
+      "name": "SERPENTI TUBOGAS DOUBLE SPIRAL WATCH",
+      "price": 325000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HER",
+      "collection": "SERPENTI",
+      "caseMaterial": "ROSE GOLD",
+      "watchShape": "CURVED",
+      "movement": "QUARTZ",
+      "strapMaterial": "METAL",
+      "caseSize": "MEDIUM MODEL",
+      "dialColor": "BLACK",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw157a2bf5/images/images/1312385.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw32d57010/images/images/worn/1462354.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw41ad4b3e/images/images/1312383.png"
+      ]
+    },
+    {
+      "id": "watch-9",
+      "name": "OCTO FINISSIMO 37 MM AUTOMATIC WATCH",
+      "price": 449000000,
+      "isNew": true,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "OCTO FINISSIMO",
+      "caseMaterial": "STEEL",
+      "watchShape": "OCTAGONAL",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "METAL",
+      "caseSize": "MEDIUM MODEL",
+      "dialColor": "SILVER",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw3ad00aac/images/images/1706542.png"
+      ]
+    },
+    {
+      "id": "watch-10",
+      "name": "OCTO FINISSIMO 37 MM ROSE GOLD WATCH",
+      "price": 430000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "OCTO FINISSIMO",
+      "caseMaterial": "ROSE GOLD",
+      "watchShape": "OCTAGONAL",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "LEATHER",
+      "caseSize": "MEDIUM MODEL",
+      "dialColor": "BLACK",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw99844625/images/images/1701310.png"
+      ]
+    },
+    {
+      "id": "watch-11",
+      "name": "OCTO FINISSIMO ULTRA-THIN STEEL WATCH",
+      "price": 364000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "OCTO FINISSIMO",
+      "caseMaterial": "STEEL",
+      "watchShape": "OCTAGONAL",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "METAL",
+      "caseSize": "EXTRA LARGE MODEL",
+      "dialColor": "GREY",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw3243a0ed/images/images/1359836.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw5c2315eb/images/images/worn/1320351.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw0857f44a/images/images/1359837.png",
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwdc34e381/images/images/1570345.png"
+      ]
+    },
+    {
+      "id": "watch-12",
+      "name": "OCTO FINISSIMO BLUE DIAL WATCH",
+      "price": 364000000,
+      "isNew": false,
+      "availableOnline": true,
+      "gender": "HIM",
+      "collection": "OCTO FINISSIMO",
+      "caseMaterial": "STEEL",
+      "watchShape": "OCTAGONAL",
+      "movement": "AUTOMATIC WINDING",
+      "strapMaterial": "METAL",
+      "caseSize": "EXTRA LARGE MODEL",
+      "dialColor": "BLUE",
+      "images": [
+        "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwd2dd5c70/images/images/1241688.png"
+      ]
+    }
+  ],
+  "carts": [],
+  "wishlist": [
+    {
+      "userId": "Vkuhn0MRUUc",
+      "watchId": 4,
+      "productId": "4",
+      "productName": "LONGINES LEGEND DIVER",
+      "price": 3400,
+      "image": "/src/assets/images/home-new/home-new-4.avif",
+      "inStock": true,
+      "id": "vX_0GbiddVE"
+    },
+    {
+      "userId": "KiUXk1Y_f3Q",
+      "watchId": "watch-2",
+      "productId": "watch-2",
+      "productName": "BVLGARI ALUMINIUM CHRONOGRAPH WATCH",
+      "price": 115000000,
+      "image": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw600f5759/images/images/1260570.png",
+      "inStock": true,
+      "id": "SsuOzxE90mw"
+    },
+    {
+      "userId": "1",
+      "watchId": "watch-9",
+      "productId": "watch-9",
+      "productName": "OCTO FINISSIMO 37 MM AUTOMATIC WATCH",
+      "price": 449000000,
+      "image": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw3ad00aac/images/images/1706542.png",
+      "inStock": true,
+      "id": "9kT40dpr_jw"
+    },
+    {
+      "userId": "Vkuhn0MRUUc",
+      "watchId": "watch-2",
+      "productId": "watch-2",
+      "productName": "BVLGARI ALUMINIUM CHRONOGRAPH WATCH",
+      "price": 115000000,
+      "image": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw600f5759/images/images/1260570.png",
+      "inStock": true,
+      "id": "pPFbCvya-hM"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-101",
+      "userId": "Vkuhn0MRUUc",
+      "createdAt": "2026-11-05T10:30:00Z",
+      "status": "Delivered",
+      "totalAmount": 15500000,
+      "items": [
+        {
+          "id": "item-101-1",
+          "watchId": 1,
+          "productName": "Casio Edifice EFR-539D",
+          "price": 4500000,
+          "quantity": 1,
+          "image": "/images/casio-1.jpg"
+        },
+        {
+          "id": "item-101-2",
+          "watchId": 2,
+          "productName": "Seiko Presage Cocktail Time",
+          "price": 11000000,
+          "quantity": 1,
+          "image": "/images/seiko-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ORD-102",
+      "userId": "Vkuhn0MRUUc",
+      "createdAt": "2026-11-07T14:15:00Z",
+      "status": "Processing",
+      "totalAmount": 8200000,
+      "items": [
+        {
+          "id": "item-102-1",
+          "watchId": 3,
+          "productName": "Citizen Eco-Drive Promaster",
+          "price": 8200000,
+          "quantity": 1,
+          "image": "/images/citizen-1.jpg"
+        }
+      ]
+    },
+    {
+      "userId": "KiUXk1Y_f3Q",
+      "items": [
+        {
+          "productId": "3",
+          "productName": "HYDROCONQUEST",
+          "productImage": "/src/assets/images/home-new/home-new-3.avif",
+          "productPrice": 1300,
+          "quantity": 2
+        }
+      ],
+      "subtotal": 2600,
+      "shippingFee": 30000,
+      "total": 32600,
+      "payment": "bank",
+      "recipient": {
+        "name": "Nguyễn Thị Hồng Hạnh",
+        "phone": "0899310556",
+        "address": {
+          "provinceCode": "11",
+          "provinceName": "Tỉnh Điện Biên",
+          "wardCode": "3176",
+          "wardName": "Xã Nà Bủng",
+          "detail": "123, abc"
+        }
+      },
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-11-17T13:23:21.765Z",
+      "id": "B_GUhfCavoI"
+    },
+    {
+      "userId": "KiUXk1Y_f3Q",
+      "items": [
+        {
+          "productId": "4",
+          "productName": "LONGINES LEGEND DIVER",
+          "productImage": "/src/assets/images/home-new/home-new-4.avif",
+          "productPrice": 3400,
+          "quantity": 1
+        },
+        {
+          "productId": "watch-3",
+          "productName": "BVLGARI ALUMINIUM GMT WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwcf916491/images/images/1679535.png",
+          "productPrice": 102000000,
+          "quantity": 1
+        },
+        {
+          "productId": "watch-4",
+          "productName": "BVLGARI ALUMINIUM DUCATI SPECIAL EDITION",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw66bff4c4/images/images/1488363.png",
+          "productPrice": 136000000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 238003400,
+      "shippingFee": 30000,
+      "total": 238033400,
+      "payment": "bank",
+      "recipient": {
+        "name": "Nguyễn Thị Hồng Hạnh",
+        "phone": "0899310556",
+        "address": {
+          "provinceCode": "92",
+          "provinceName": "Thành phố Cần Thơ",
+          "wardCode": "31135",
+          "wardName": "Phường Ninh Kiều",
+          "detail": "123, abc"
+        }
+      },
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-11-17T14:10:58.779Z",
+      "id": "9xIaut2RFE8"
+    },
+    {
+      "userId": "KiUXk1Y_f3Q",
+      "items": [
+        {
+          "productId": "watch-2",
+          "productName": "BVLGARI ALUMINIUM CHRONOGRAPH WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw600f5759/images/images/1260570.png",
+          "productPrice": 115000000,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 345000000,
+      "shippingFee": 30000,
+      "total": 345030000,
+      "payment": "bank",
+      "recipient": {
+        "name": "Nguyễn Thị Hồng Hạnh",
+        "phone": "0899310556",
+        "address": {
+          "provinceCode": "4",
+          "provinceName": "Tỉnh Cao Bằng",
+          "wardCode": "1636",
+          "wardName": "Xã Bế Văn Đàn",
+          "detail": "123, abc"
+        }
+      },
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-11-17T14:34:41.382Z",
+      "id": "pcwhCctp2ak"
+    },
+    {
+      "userId": "KiUXk1Y_f3Q",
+      "items": [
+        {
+          "productId": "watch-2",
+          "productName": "BVLGARI ALUMINIUM CHRONOGRAPH WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw600f5759/images/images/1260570.png",
+          "productPrice": 115000000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 115000000,
+      "shippingFee": 30000,
+      "total": 115030000,
+      "payment": "bank",
+      "recipient": {
+        "name": "Nguyễn Thị Hồng Hạnh",
+        "phone": "0899310556",
+        "address": {
+          "provinceCode": "4",
+          "provinceName": "Tỉnh Cao Bằng",
+          "wardCode": "1636",
+          "wardName": "Xã Bế Văn Đàn",
+          "detail": "123, abc"
+        }
+      },
+      "note": "",
+      "status": "Cancelled",
+      "createdAt": "2026-11-17T15:58:47.848Z",
+      "id": "hVIzZDxVzhw"
+    },
+    {
+      "userId": "KiUXk1Y_f3Q",
+      "items": [
+        {
+          "productId": "watch-6",
+          "productName": "SERPENTI TUBOGAS BLACK DIAL WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw43c1ec1c/images/images/1149124.png",
+          "productPrice": 183000000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 183000000,
+      "shippingFee": 30000,
+      "total": 183030000,
+      "payment": "bank",
+      "recipient": {
+        "name": "Nguyễn Thị Hồng Hạnh",
+        "phone": "0899310556",
+        "address": {
+          "provinceCode": "4",
+          "provinceName": "Tỉnh Cao Bằng",
+          "wardCode": "1636",
+          "wardName": "Xã Bế Văn Đàn",
+          "detail": "123, abc"
+        }
+      },
+      "note": "",
+      "status": "Cancelled",
+      "createdAt": "2026-11-24T00:23:00.172Z",
+      "id": "R6_xXkvhHtU"
+    },
+    {
+      "userId": "1",
+      "items": [
+        {
+          "productId": "watch-2",
+          "productName": "BVLGARI ALUMINIUM CHRONOGRAPH WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw600f5759/images/images/1260570.png",
+          "productPrice": 115000000,
+          "quantity": 6
+        },
+        {
+          "productId": "watch-5",
+          "productName": "SERPENTI TUBOGAS SINGLE SPIRAL WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwd4cb67a1/images/images/1149131.png",
+          "productPrice": 183000000,
+          "quantity": 8
+        },
+        {
+          "productId": "watch-1",
+          "productName": "BVLGARI ALUMINIUM WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwbe039851/images/images/1260573.png",
+          "productPrice": 89900000,
+          "quantity": 2
+        },
+        {
+          "productId": "watch-3",
+          "productName": "BVLGARI ALUMINIUM GMT WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwcf916491/images/images/1679535.png",
+          "productPrice": 102000000,
+          "quantity": 2
+        },
+        {
+          "productId": "watch-4",
+          "productName": "BVLGARI ALUMINIUM DUCATI SPECIAL EDITION",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dw66bff4c4/images/images/1488363.png",
+          "productPrice": 136000000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 2673800000,
+      "shippingFee": 30000,
+      "total": 2673830000,
+      "payment": "cod",
+      "recipient": {
+        "name": "Lê Thị Hân",
+        "phone": "0912345678",
+        "address": {
+          "provinceCode": "75",
+          "provinceName": "Thành phố Đồng Nai",
+          "wardCode": "26017",
+          "wardName": "Phường Tam Hiệp",
+          "detail": "hgfkhk"
+        }
+      },
+      "note": "",
+      "status": "Pending",
+      "createdAt": "2026-11-27T12:34:31.974Z",
+      "id": "Vgs4P-1bOsc"
+    },
+    {
+      "userId": "Vkuhn0MRUUc",
+      "items": [
+        {
+          "productId": "watch-1",
+          "productName": "BVLGARI ALUMINIUM WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwbe039851/images/images/1260573.png",
+          "productPrice": 89900000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 89900000,
+      "shippingFee": 30000,
+      "total": 89930000,
+      "payment": "bank",
+      "recipient": {
+        "name": "Hana Lee",
+        "phone": "0912345678",
+        "address": {
+          "provinceCode": "92",
+          "provinceName": "Thành phố Cần Thơ",
+          "wardCode": "31340",
+          "wardName": "Phường Ngã Bảy",
+          "detail": "12345"
+        }
+      },
+      "note": "",
+      "status": "Cancelled",
+      "createdAt": "2026-12-02T17:56:06.203Z",
+      "id": "Wxdjghd_kAg"
+    },
+    {
+      "userId": "Vkuhn0MRUUc",
+      "items": [
+        {
+          "productId": "watch-5",
+          "productName": "SERPENTI TUBOGAS SINGLE SPIRAL WATCH",
+          "productImage": "https://media2.bulgari.com/f_auto,q_auto,c_pad,w_800,h_800/production/dwd4cb67a1/images/images/1149131.png",
+          "productPrice": 183000000,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 183000000,
+      "shippingFee": 30000,
+      "total": 183030000,
+      "payment": "cod",
+      "recipient": {
+        "name": "Hana Lee",
+        "phone": "0912345678",
+        "address": {
+          "provinceCode": "48",
+          "provinceName": "Thành phố Đà Nẵng",
+          "wardCode": "20242",
+          "wardName": "Phường Hải Châu",
+          "detail": "12345"
+        }
+      },
+      "note": "",
+      "status": "Pending",
+      "createdAt": "2026-12-02T18:15:25.717Z",
+      "id": "WH3g5GNBilU"
+    }
+  ],
+  "comments": [
+    {
+      "productId": "watch-2",
+      "userId": "Vkuhn0MRUUc",
+      "userName": "Hana Lee",
+      "content": "hello",
+      "createdAt": "2026-11-27T08:16:11.863Z",
+      "id": "aMU4UA7V6eQ"
+    },
+    {
+      "productId": "watch-2",
+      "userId": "KiUXk1Y_f3Q",
+      "userName": "Nguyễn Thị Hồng Hạnh",
+      "content": "tui là trùm boom hàng việt nam, mà ko nỡ bom sản phẩm này",
+      "createdAt": "2026-11-27T08:19:37.255Z",
+      "id": "TV6FyzysHHI"
+    },
+    {
+      "productId": "watch-2",
+      "userId": "Vkuhn0MRUUc",
+      "userName": "Hana Lee",
+      "content": "sản phẩm cực kỳ chất lượng uy tín",
+      "createdAt": "2026-11-27T08:20:09.755Z",
+      "id": "cORS23-9dic"
+    },
+    {
+      "productId": "watch-2",
+      "userId": "KiUXk1Y_f3Q",
+      "userName": "Nguyễn Thị Hồng Hạnh",
+      "content": "sản phẩm này còn hàng không shop",
+      "createdAt": "2026-11-27T09:13:55.968Z",
+      "id": "2tix0IRSFkM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
